@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+minisom==2.3.6
+numpy==2.3.5
+pillow
